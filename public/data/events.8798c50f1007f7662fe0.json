@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:56:02Z",
+  "generatedAt": "2026-12-02T11:00:58Z",
   "events": [
     {
       "company": "Noble",
@@ -7260,6 +7260,20 @@
       "reviewStatus": "acknowledged",
       "sourceId": "source-74389d54b2abb075bfec2d71e508fbf29493e9d6364c77ff1f2169cf585133e2",
       "newsCategory": "일정"
+    },
+    {
+      "id": "news-a3c56a8d0f99d1cefab8",
+      "company": "Transocean",
+      "title": "Transocean Closes Valaris Acquisition, Creating the World's Premier Offshore Drilling Fleet",
+      "url": "https://www.deepwater.com/news/detail?ID=30726",
+      "publishedAt": "2026-12-01",
+      "vessels": [],
+      "classification": "official-news-signal",
+      "autoApplied": false,
+      "pendingReview": false,
+      "reviewStatus": "acknowledged",
+      "sourceId": "source-0e3af67ea30125687d8b90fed3e7f33dfa930a5a94debbacd89af038a412fdcc",
+      "newsCategory": "경영·인사"
     }
   ]
 }
