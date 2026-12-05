@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "lastCollectedAt": "2026-12-05T07:48:18Z",
+  "lastCollectedAt": "2026-12-05T20:31:30Z",
   "lastReadAt": "2026-11-04T06:36:44Z",
   "lastAppliedAt": "2026-11-04T06:36:44Z",
   "collectionErrors": [
@@ -12,7 +12,7 @@
       "error": "ValueError: Valaris investor page did not expose a fleet report PDF",
       "httpStatus": null,
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Valaris",
@@ -22,7 +22,7 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0000314808.json",
       "httpStatus": 403,
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Valaris",
@@ -32,7 +32,7 @@
       "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)",
       "httpStatus": null,
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Valaris",
@@ -42,7 +42,7 @@
       "error": "ValueError: URL is not an official source for Valaris: https://investor.deepwater.com/news-releases/news-release-details/transocean-closes-valaris-acquisition-creating-worlds-premier",
       "httpStatus": null,
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Valaris",
@@ -52,7 +52,7 @@
       "error": "ValueError: URL is not an official source for Valaris: https://www.deepwater.com/news/detail?ID=30726",
       "httpStatus": null,
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Valaris",
@@ -62,7 +62,7 @@
       "error": "ValueError: URL is not an official source for Valaris: https://www.deepwater.com/news/detail?ID=30681",
       "httpStatus": null,
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Valaris",
@@ -72,7 +72,7 @@
       "error": "ValueError: URL is not an official source for Valaris: https://www.deepwater.com/news/detail?ID=30676",
       "httpStatus": null,
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Valaris",
@@ -82,7 +82,7 @@
       "error": "ValueError: URL is not an official source for Valaris: https://www.deepwater.com/news/detail?ID=30626",
       "httpStatus": null,
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Valaris",
@@ -92,7 +92,7 @@
       "error": "ValueError: URL is not an official source for Valaris: https://www.deepwater.com/news/detail?ID=30621",
       "httpStatus": null,
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Noble",
@@ -102,7 +102,7 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-third-quarter-2026-results",
       "httpStatus": 403,
       "lastSuccessAt": "2026-11-21T07:11:43Z",
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Noble",
@@ -112,7 +112,7 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announce-third-quarter-2026-results",
       "httpStatus": 403,
       "lastSuccessAt": "2026-11-21T07:11:43Z",
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Noble",
@@ -122,7 +122,7 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-second-quarter-2026-results",
       "httpStatus": 403,
       "lastSuccessAt": "2026-11-21T07:11:43Z",
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Noble",
@@ -132,17 +132,7 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announce-second-quarter-2026-results",
       "httpStatus": 403,
       "lastSuccessAt": "2026-11-21T07:11:43Z",
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
-    },
-    {
-      "company": "Noble",
-      "kind": "official-news",
-      "url": "https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-pricing-upsized-offering-800",
-      "phase": null,
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-pricing-upsized-offering-800",
-      "httpStatus": 403,
-      "lastSuccessAt": "2026-11-21T07:11:43Z",
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Noble",
@@ -152,7 +142,17 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-proposed-offering-500-million",
       "httpStatus": 403,
       "lastSuccessAt": "2026-11-21T07:11:43Z",
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
+    },
+    {
+      "company": "Noble",
+      "kind": "official-news",
+      "url": "https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-pricing-upsized-offering-800",
+      "phase": null,
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-pricing-upsized-offering-800",
+      "httpStatus": 403,
+      "lastSuccessAt": "2026-11-21T07:11:43Z",
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Noble",
@@ -162,7 +162,7 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-new-director-appointment",
       "httpStatus": 403,
       "lastSuccessAt": "2026-11-21T07:11:43Z",
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Noble",
@@ -172,7 +172,7 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-first-quarter-2026-results",
       "httpStatus": 403,
       "lastSuccessAt": "2026-11-21T07:11:43Z",
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     },
     {
       "company": "Noble",
@@ -182,7 +182,7 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announce-first-quarter-2026-results",
       "httpStatus": 403,
       "lastSuccessAt": "2026-11-21T07:11:43Z",
-      "lastAttemptAt": "2026-12-05T07:47:40Z"
+      "lastAttemptAt": "2026-12-05T20:30:40Z"
     }
   ],
   "documents": {
@@ -222,7 +222,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-861d50671254a28132f1018c532fc83d": {
       "jobId": "job-861d50671254a28132f1018c532fc83d",
@@ -241,7 +241,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "자금·주주"
     },
     "job-ed669224aa2784091ad41fa4a01fd90d": {
@@ -261,7 +261,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "일정"
     },
     "job-825a0e9d976358836d374fddaee447a3": {
@@ -281,7 +281,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-204021e5247c075be7ab685d60ca23f5": {
       "jobId": "job-204021e5247c075be7ab685d60ca23f5",
@@ -300,7 +300,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-0ae026d8b4130c14d931d3a0818eb790": {
       "jobId": "job-0ae026d8b4130c14d931d3a0818eb790",
@@ -319,7 +319,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-ce22a7588cbfa6d7bd55397b0e0da4db": {
       "jobId": "job-ce22a7588cbfa6d7bd55397b0e0da4db",
@@ -338,7 +338,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-7285f1da996397fc3c313342471007b2": {
       "jobId": "job-7285f1da996397fc3c313342471007b2",
@@ -388,7 +388,7 @@
           "quote": "Awarded a one-well extension by Murphy in Ivory Coast"
         }
       ],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "Fleet Status",
       "selected": true
     },
@@ -409,7 +409,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "일정"
     },
     "job-98a628dcab064fb6d63db254d7d35b31": {
@@ -429,7 +429,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "계약",
       "selected": true
     },
@@ -450,7 +450,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-3e1e293f554a03152e0bc26d52c015df": {
       "jobId": "job-3e1e293f554a03152e0bc26d52c015df",
@@ -469,7 +469,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-cada35436ae1cdf9916f832de41b031c": {
       "jobId": "job-cada35436ae1cdf9916f832de41b031c",
@@ -534,7 +534,7 @@
           "quote": "Awarded a 1,156-day contract extension with Petrobras in Brazil."
         }
       ],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "Fleet Status",
       "selected": true
     },
@@ -555,7 +555,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-aa516ba301eb3575037ce1758f6439a5": {
       "jobId": "job-aa516ba301eb3575037ce1758f6439a5",
@@ -574,7 +574,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-9f7dc311ac47397cb5e5ee240c497dac": {
       "jobId": "job-9f7dc311ac47397cb5e5ee240c497dac",
@@ -593,7 +593,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "일정"
     },
     "job-630779ae67d3e1a9cee78d7cbba4c250": {
@@ -613,7 +613,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-243a104f4c7d0fe74288ad7310f22864": {
       "jobId": "job-243a104f4c7d0fe74288ad7310f22864",
@@ -689,7 +689,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-21c02e35d8a54177f09a3d1ce29ea3dc": {
       "jobId": "job-21c02e35d8a54177f09a3d1ce29ea3dc",
@@ -1139,7 +1139,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "실적"
     },
     "job-aeb628e50318815f06eaba8165d0ba29": {
@@ -1159,7 +1159,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "실적"
     },
     "job-b67578c6facbd3fe40d8f71001c39152": {
@@ -1179,7 +1179,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "실적"
     },
     "job-4c9a97f96865aaafa88f9d55f3c6ebf7": {
@@ -1199,7 +1199,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "실적"
     },
     "job-6a72d1ea3c67aa7d32bc45950ec718a1": {
@@ -1258,7 +1258,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-891ab22917870956a2680bbd8f90c820": {
       "jobId": "job-891ab22917870956a2680bbd8f90c820",
@@ -1277,7 +1277,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "일정"
     },
     "job-7d0d5a707821ca3ea5b429dc43fdbdcd": {
@@ -1297,7 +1297,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-bbef7a942f8027df03ced1e0e2e8ec08": {
       "jobId": "job-bbef7a942f8027df03ced1e0e2e8ec08",
@@ -1316,7 +1316,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "일정"
     },
     "job-184911aae089467cd868268457a48f03": {
@@ -1336,7 +1336,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "자금·주주"
     },
     "job-324bbf6df4c229dad1201594e30593ed": {
@@ -1356,7 +1356,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "자금·주주"
     },
     "job-98133dbfd504609e6e27dadc9010ee22": {
@@ -1376,7 +1376,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "자금·주주"
     },
     "job-465cb8ece0d498a7a9d296cad69ff903": {
@@ -1396,7 +1396,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "자금·주주"
     },
     "job-ad6c8b8fdcea2003d189236219d7fcba": {
@@ -1416,7 +1416,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-ec4bac03741a8a886cb10ad33423077e": {
       "jobId": "job-ec4bac03741a8a886cb10ad33423077e",
@@ -1435,7 +1435,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-55557c962588f8a378871c5dc8e4233c": {
       "jobId": "job-55557c962588f8a378871c5dc8e4233c",
@@ -1454,7 +1454,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "일정"
     },
     "job-935b2ff23844a40a95b83c15b374d5f4": {
@@ -1474,7 +1474,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-fd7b1b2c86c375c39030f644e27922ab": {
       "jobId": "job-fd7b1b2c86c375c39030f644e27922ab",
@@ -1493,7 +1493,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-bb433a9ab74a9949ac3eb8afc4ff033f": {
       "jobId": "job-bb433a9ab74a9949ac3eb8afc4ff033f",
@@ -1512,7 +1512,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "경영·인사"
     },
     "job-6e67f0453a099418aa9bac42ea0a2b72": {
@@ -1532,7 +1532,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-49291851598ab693e305d7cec946ecff": {
       "jobId": "job-49291851598ab693e305d7cec946ecff",
@@ -1551,7 +1551,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-07631d618619ac6c78b42dbc5b4c4afd": {
       "jobId": "job-07631d618619ac6c78b42dbc5b4c4afd",
@@ -1570,7 +1570,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "일정"
     },
     "job-70f44957a080a27df3117d8dfe545f35": {
@@ -1590,7 +1590,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z"
+      "lastSuccessAt": "2026-12-05T20:31:30Z"
     },
     "job-a761f623ea072f38b9232ec1d6b52394": {
       "jobId": "job-a761f623ea072f38b9232ec1d6b52394",
@@ -1631,7 +1631,7 @@
           "quote": "five-well option has been exercised"
         }
       ],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "계약",
       "selected": true
     },
@@ -2103,7 +2103,7 @@
           "quote": "Q3/Q4-27 2030"
         }
       ],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "reportDate": "2026-10-26"
     },
     "job-a70de7e882508b6c3a7faebe59faeac3": {
@@ -2637,7 +2637,7 @@
           "quote": "Oct-28 Aug-29 454,000"
         }
       ],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "reportDate": "2026-11-02"
     },
     "job-898fa185c1b0ecd3eccf0a8df3e12b46": {
@@ -2657,7 +2657,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "실적"
     },
     "job-86d1e2206b4a42417271ce35ec632531": {
@@ -2677,7 +2677,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "Fleet Status",
       "selected": true
     },
@@ -3432,7 +3432,7 @@
           "quote": "Sonangol Quenguela — May-24 Jul-28, page:4"
         }
       ],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "reportDate": "2026-11-03"
     },
     "job-ee55007085cbf39ac6f9d9c23be74bdb": {
@@ -3452,7 +3452,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "실적"
     },
     "job-6f7bbbdb6ca2e68ef5ec44112192e6e1": {
@@ -3652,7 +3652,7 @@
       "nextAttemptAfter": 0,
       "openHolds": [],
       "changes": [],
-      "lastSuccessAt": "2026-12-05T07:48:18Z",
+      "lastSuccessAt": "2026-12-05T20:31:30Z",
       "newsCategory": "경영·인사"
     }
   }
