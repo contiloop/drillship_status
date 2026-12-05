@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:27:59Z",
+  "generatedAt": "2026-12-05T07:48:18Z",
   "updatedAsOf": "2026-11-03",
   "dataHash": "4344e4c62aa8e335f66a",
-  "stateFingerprint": "805f3f0ef532b2e9c2c5",
+  "stateFingerprint": "cc2b16f6bf78faa071d7",
   "fleetFile": "fleet.4344e4c62aa8e335f66a.json",
   "eventsFile": "events.8798c50f1007f7662fe0.json",
   "eventsHash": "8798c50f1007f7662fe0",
@@ -18,7 +18,7 @@
       "discovery": "official-index",
       "sha256": "4dd3a586ae73f5752ae3893a970800ec6c8300dfd110e9c067c5f525bfebaa22",
       "reportDate": "2026-10-26",
-      "lastSuccessAt": "2026-12-04T13:27:22Z",
+      "lastSuccessAt": "2026-12-05T07:47:40Z",
       "httpStatus": 200,
       "error": null,
       "health": "healthy",
@@ -31,7 +31,7 @@
       "discovery": "official-wordpress-api",
       "sha256": "3c9b8d84b0138fed05297cbb805e95430ae51da78260cc85b9e66c449fd0163f",
       "reportDate": "2026-11-03",
-      "lastSuccessAt": "2026-12-04T13:27:22Z",
+      "lastSuccessAt": "2026-12-05T07:47:40Z",
       "httpStatus": 200,
       "error": null,
       "health": "healthy",
@@ -44,7 +44,7 @@
       "discovery": "official-index",
       "sha256": "86a470d9af277a767d7c09226b20e6a8369b57b30e20792d5d056a41ec5aab56",
       "reportDate": "2026-11-02",
-      "lastSuccessAt": "2026-12-04T13:27:22Z",
+      "lastSuccessAt": "2026-12-05T07:47:40Z",
       "httpStatus": 200,
       "error": null,
       "health": "healthy",
@@ -57,7 +57,7 @@
       "discovery": "fallback-after-HTTPError",
       "sha256": "c94713719e350294eb91b0361212df7e5951c8d00b9e108ff7afa4a797e55e80",
       "reportDate": "2026-11-02",
-      "lastSuccessAt": "2026-12-04T13:27:22Z",
+      "lastSuccessAt": "2026-12-05T07:47:40Z",
       "httpStatus": 200,
       "error": "ValueError: Valaris investor page did not expose a fleet report PDF",
       "health": "healthy",
@@ -72,7 +72,7 @@
       "reportDate": "2026-10-26",
       "documentUrl": "https://noblecorp.com/download/noble-corporation-fleet-status-report-4/?wpdmdl=4015",
       "sha256": "4dd3a586ae73f5752ae3893a970800ec6c8300dfd110e9c067c5f525bfebaa22",
-      "lastSuccessAt": "2026-12-04T13:27:22Z",
+      "lastSuccessAt": "2026-12-05T07:47:40Z",
       "httpStatus": 200,
       "error": null
     },
@@ -83,7 +83,7 @@
       "reportDate": "2026-11-03",
       "documentUrl": "https://www.seadrill.com/wp-content/uploads/2026/11/Seadrill-Fleet-Status-Report-November-2026-vF.pdf",
       "sha256": "3c9b8d84b0138fed05297cbb805e95430ae51da78260cc85b9e66c449fd0163f",
-      "lastSuccessAt": "2026-12-04T13:27:22Z",
+      "lastSuccessAt": "2026-12-05T07:47:40Z",
       "httpStatus": 200,
       "error": null
     },
@@ -94,7 +94,7 @@
       "reportDate": "2026-11-02",
       "documentUrl": "https://www.deepwater.com/documents/FleetStatusReport/2026/November%202026%20Fleet%20Status%20Report.pdf",
       "sha256": "86a470d9af277a767d7c09226b20e6a8369b57b30e20792d5d056a41ec5aab56",
-      "lastSuccessAt": "2026-12-04T13:27:22Z",
+      "lastSuccessAt": "2026-12-05T07:47:40Z",
       "httpStatus": 200,
       "error": null
     },
@@ -105,7 +105,7 @@
       "reportDate": "2026-11-02",
       "documentUrl": "https://s23.q4cdn.com/956522167/files/doc_financials/2026/q2/08052026-Fleet-Status-Report_FINAL.pdf",
       "sha256": "c94713719e350294eb91b0361212df7e5951c8d00b9e108ff7afa4a797e55e80",
-      "lastSuccessAt": "2026-12-04T13:27:22Z",
+      "lastSuccessAt": "2026-12-05T07:47:40Z",
       "httpStatus": 200,
       "error": "ValueError: Valaris investor page did not expose a fleet report PDF"
     }
@@ -150,7 +150,7 @@
         "lastReadAt": null
       }
     ],
-    "lastCollectedAt": "2026-12-04T13:27:59Z",
+    "lastCollectedAt": "2026-12-05T07:48:18Z",
     "lastReadAt": "2026-11-04T06:36:44Z",
     "lastAppliedAt": "2026-11-04T06:36:44Z",
     "usageLimitedUntil": null,
@@ -163,7 +163,7 @@
         "error": "ValueError: Valaris investor page did not expose a fleet report PDF",
         "httpStatus": null,
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Valaris",
@@ -173,7 +173,7 @@
         "error": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0000314808.json",
         "httpStatus": 403,
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Valaris",
@@ -183,7 +183,7 @@
         "error": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)",
         "httpStatus": null,
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Valaris",
@@ -193,7 +193,7 @@
         "error": "ValueError: URL is not an official source for Valaris: https://investor.deepwater.com/news-releases/news-release-details/transocean-closes-valaris-acquisition-creating-worlds-premier",
         "httpStatus": null,
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Valaris",
@@ -203,7 +203,7 @@
         "error": "ValueError: URL is not an official source for Valaris: https://www.deepwater.com/news/detail?ID=30726",
         "httpStatus": null,
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Valaris",
@@ -213,7 +213,7 @@
         "error": "ValueError: URL is not an official source for Valaris: https://www.deepwater.com/news/detail?ID=30681",
         "httpStatus": null,
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Valaris",
@@ -223,7 +223,7 @@
         "error": "ValueError: URL is not an official source for Valaris: https://www.deepwater.com/news/detail?ID=30676",
         "httpStatus": null,
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Valaris",
@@ -233,7 +233,7 @@
         "error": "ValueError: URL is not an official source for Valaris: https://www.deepwater.com/news/detail?ID=30626",
         "httpStatus": null,
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Valaris",
@@ -243,7 +243,7 @@
         "error": "ValueError: URL is not an official source for Valaris: https://www.deepwater.com/news/detail?ID=30621",
         "httpStatus": null,
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Noble",
@@ -253,7 +253,7 @@
         "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-third-quarter-2026-results",
         "httpStatus": 403,
         "lastSuccessAt": "2026-11-21T07:11:43Z",
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Noble",
@@ -263,7 +263,7 @@
         "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announce-third-quarter-2026-results",
         "httpStatus": 403,
         "lastSuccessAt": "2026-11-21T07:11:43Z",
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Noble",
@@ -273,7 +273,7 @@
         "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-second-quarter-2026-results",
         "httpStatus": 403,
         "lastSuccessAt": "2026-11-21T07:11:43Z",
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Noble",
@@ -283,7 +283,7 @@
         "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announce-second-quarter-2026-results",
         "httpStatus": 403,
         "lastSuccessAt": "2026-11-21T07:11:43Z",
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Noble",
@@ -293,7 +293,7 @@
         "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-pricing-upsized-offering-800",
         "httpStatus": 403,
         "lastSuccessAt": "2026-11-21T07:11:43Z",
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Noble",
@@ -303,7 +303,7 @@
         "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-proposed-offering-500-million",
         "httpStatus": 403,
         "lastSuccessAt": "2026-11-21T07:11:43Z",
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Noble",
@@ -313,7 +313,7 @@
         "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-new-director-appointment",
         "httpStatus": 403,
         "lastSuccessAt": "2026-11-21T07:11:43Z",
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Noble",
@@ -323,7 +323,7 @@
         "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announces-first-quarter-2026-results",
         "httpStatus": 403,
         "lastSuccessAt": "2026-11-21T07:11:43Z",
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       },
       {
         "company": "Noble",
@@ -333,7 +333,7 @@
         "error": "HTTPError: 403 Client Error: Forbidden for url: https://noble.gcs-web.com/news-releases/news-release-details/noble-corporation-plc-announce-first-quarter-2026-results",
         "httpStatus": 403,
         "lastSuccessAt": "2026-11-21T07:11:43Z",
-        "lastAttemptAt": "2026-12-04T13:27:22Z"
+        "lastAttemptAt": "2026-12-05T07:47:40Z"
       }
     ],
     "readingErrors": []
